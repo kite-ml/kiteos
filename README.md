@@ -298,3 +298,5 @@ suite (for example the gripper-toggle ratchet replay in `tests/fixtures/`).
 ## License
 
 Copyright 2026 Kite ML. Third-party components and their licenses are listed in [NOTICE](NOTICE).
+
+Made by [Kite](https://kiteml.com). To run a hosted robot model on your robot, see the [Model Gateway](https://docs.kiteml.com/platform-api/model-gateway) (beta).
